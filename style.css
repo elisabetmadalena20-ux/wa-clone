@@ -1,0 +1,344 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.utama{
+    width: 100%;
+    height: 100vh;
+    background-color: #233867;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bungkus{
+    width: 95%;
+    height: 90vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.utama-kiri{
+    width: 31%;
+    height: 90vh;
+    background-color: #0175C8;
+}
+.utama-kanan{
+    width: 69%;
+    height: 90vh;
+}
+.vl{
+    width: 0.2%;
+    height: 90vh;
+    background-color: #a2a2a2;
+}
+.kiri-atas{
+    width: 100%;
+    height: 8vh;
+    background-color: #0044A6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bungkus-atas{
+    width: 95%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.atas-img{
+    width: 30%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+}
+.atas-img p{
+    margin-left: 5px;
+}
+.atas-img img{
+    width: 35%;
+    border-radius: 50px;
+}
+.atas-icon{
+    width: 40%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.atas-icon img{
+    width: 12%;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.cari{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.bungkus-cari{
+    width: 95%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.cari-bungkus{
+    width: 88%;
+    height: 4vh;
+    background-color: #0044A6;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cari-kiri{
+    width: 15%;
+    height: 4vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.cari-input{
+    width: 85%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+::placeholder{
+    color: aliceblue;
+}
+.cari-input input{
+    width: 100%;
+    height: 4vh;
+    background: transparent;
+    border: 0px;
+    color: aliceblue;
+    font-size: 20px;
+    outline: none;
+}
+.cari-kiri img{
+    width: 30%;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.cari-img{
+    width: 10%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center     ;
+}
+.cari-img img{
+    width: 50%;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.bungkus-chat{
+    width: 100%;
+    height: 76vh;
+    overflow: scroll;
+}
+.bungkus-chat::-webkit-scrollbar{
+    display: none;
+}
+.kotak-chat{
+    width: 100%;
+    height: 8vh;
+    background-color: #0044A6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.kotak-chat1{
+    width: 100%;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+.kotak-chat:hover{
+    background-color: #29ABCB;
+}
+.kotak-chat1:hover{
+    background-color: #29ABCB;
+}
+.chat-utama{
+    width: 95%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.chat-img{
+    width: 11%;
+    height: 6vh;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 50px;
+}
+.chat-img img{
+    width: 150%;
+}
+.chat-tengah{
+    width: 60%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+}
+.chat-tengah h3,p{
+    color: aliceblue;
+}
+.chat-waktu{
+    width: 20%;
+    height: 6vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.bungkus-kanan{
+    width: 100%;
+    height: 8vh;
+    background-color: #0044A6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.kanan-utama{
+    width: 98%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.kanan-img{
+    width: 20%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 10px;
+}
+.kanan-img h3{
+    color: aliceblue;
+}
+.img-img{
+    width: 23%;
+    height: 6vh;
+    overflow: hidden;
+    border-radius: 50px;
+}
+.img-img img{
+    width: 120%;
+}
+.kanan-cari{
+    width: 8%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.kanan-cari img{
+    width: 25%;
+}
+.utama-cakap{
+    width: 100%;
+    height: 82vh;
+    background-image: url(img/—Pngtree—abstract\ doodle\ art_13118592.png);
+    background-size: cover;
+}
+.bungkus-pesan{
+    width: 100%;
+    height: 8vh;
+    background-color: #0044A6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.pesan-utama{
+    width: 98%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.pesan-kiri{
+    width: 5%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pesan-kiri img{
+    width: 50%;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.pesan-tengah{
+    width: 90%;
+    height: 6vh;
+    background-color: #0175C8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+.pesan-input{
+    width: 98%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.emot{
+    width: 5%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.emot p{
+    font-size: 22px;
+}
+.input-bawah{
+    width: 95%;
+    height: 4vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.input-bawah input{
+    width: 100%;
+    height: 4vh;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 18px;
+    color: aliceblue;
+}
+.pesan-kanan{
+    width: 5%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.pesan-kanan img{
+    width: 50%;
+    filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(7500%) hue-rotate(359deg) brightness(98%) contrast(108%);
+}
+.isi-chat-utama{
+    width: 100%;
+    height: 73.8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-size: 40px;
+}
