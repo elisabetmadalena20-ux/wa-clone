@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,7 +7,6 @@
     <link rel="shortcut icon" href="img/whatsapp.png" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
     <div class="utama">
         <div class="bungkus">
@@ -16,8 +14,8 @@
                 <div class="kiri-atas">
                     <div class="bungkus-atas">
                         <div class="atas-img">
-                            <img src="img/d4712700-7aa7-1f6c-9d61-b97b76f85a5c.jpg" alt="">
-                            <p>iamauschwitz</p>
+                            <img src="img/elisabet.jpeg" alt="">
+                            <p>Elisabetiz</p>
                         </div>
                         <div class="atas-icon">
                             <img src="img/community.png" alt="">
@@ -50,8 +48,8 @@
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Kang Galon Komplek</h3>
-                                    <p>✔ galonnyo om 🤏🤏</p>
+                                    <h3>Bordep</h3>
+                                    <p>✔ SUMPAH!</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -66,8 +64,8 @@
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Kang Wifi Indigo</h3>
-                                    <p>✔✔ Wifi Gangguan om</p>
+                                    <h3>8b</h3>
+                                    <p>✔✔ Link zoom</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -82,8 +80,8 @@
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Kang Bangunan</h3>
-                                    <p>Siap om laksanakan</p>
+                                    <h3>+62345678</h3>
+                                    <p>Paket</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -94,12 +92,12 @@
                     <div class="kotak-chat1">
                         <div class="chat-utama">
                             <div class="chat-img">
-                                <img src="img/1644946556275.jpg" alt="">
+                                <img src="img/kono.jpg" alt="">
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Kang Utang</h3>
-                                    <p>✔pinjem 100 bang 😀😀</p>
+                                    <h3>Keonho♥️</h3>
+                                    <p>✔ Hah</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -114,8 +112,8 @@
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Masa Lalu</h3>
-                                    <p>gk app, nanti aja ktemu</p>
+                                    <h3>Pelayan minggu</h3>
+                                    <p>Latihan hari jumat ya @all</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -130,8 +128,8 @@
                             </div>
                             <div class="chat-tengah">
                                 <div class="chat-text">
-                                    <h3>Mantan Temen</h3>
-                                    <p>sedang mengetik...</p>
+                                    <h3>Mutiah</h3>
+                                    <p>✔✔ hari senin be</p>
                                 </div>
                             </div>
                             <div class="chat-waktu">
@@ -237,8 +235,7 @@
                     </div>
                 </div>
             </div>
-            <div class="vl">
-            </div>
+            <div class="vl"></div>
             <div class="utama-kanan">
                 <div class="bungkus-kanan">
                     <div class="kanan-utama">
@@ -259,7 +256,7 @@
                 </div>
                 <div class="utama-cakap">
                     <div class="isi-chat-utama">
-                        <h2>Whatsapp  clone by namakalian</h2>
+                        <h2>Whatsapp clone by namakalian</h2>
                     </div>
                     <div class="bungkus-pesan">
                         <div class="pesan-utama">
@@ -285,6 +282,200 @@
             </div>
         </div>
     </div>
-</body>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const chatItems = document.querySelectorAll('.kotak-chat, .kotak-chat1');
+        const messageInput = document.querySelector('.input-bawah input');
+        const sendBtn = document.querySelector('.pesan-kanan');
+        const chatArea = document.querySelector('.isi-chat-utama');
+        const contactNameHeader = document.querySelector('.online h3');
+        const statusHeader = document.querySelector('.online p');
+        const searchInput = document.querySelector('.cari-input input');
+        const mainImgHeader = document.querySelector('.img-img img');
+        const chatHistory = {};
+        let currentContact = "";
+        const sendSound = new Audio('https://raw.githubusercontent.com/ArunMichaelTarigan/whatsapp-clone/master/res/raw/whatsapp_outgoing_message.mp3');
+        const receiveSound = new Audio('https://raw.githubusercontent.com/ArunMichaelTarigan/whatsapp-clone/master/res/raw/whatsapp_incoming_message.mp3');
+        chatArea.innerHTML = "";
+        chatArea.style.cssText = `
+            display: flex;
+            flex-direction: column;
+            padding: 20px;
+            overflow-y: auto;
+            height: 76vh;
+            background-size: contain;
+        `;
+        const styleSheet = document.createElement('style');
+        styleSheet.innerHTML = `
+            @keyframes popIn { from { transform: scale(0.9); opacity: 0; } to { transform: scale(1); opacity: 1; } }
+            .isi-chat-utama::-webkit-scrollbar { width: 5px; }
+            .isi-chat-utama::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.2); border-radius: 10px; }
+        `;
+        document.head.appendChild(styleSheet);
+        const getTime = () => {
+            const now = new Date();
+            return now.getHours().toString().padStart(2, '0') + ":" + now.getMinutes().toString().padStart(2, '0');
+        };
+        const createBubble = (text, isMine = true) => {
+            const container = document.createElement('div');
+            container.style.cssText = `
+                display: flex;
+                width: 100%;
+                justify-content: ${isMine ? 'flex-end' : 'flex-start'};
+                margin-bottom: 12px;
+                animation: popIn 0.25s ease-out;
+            `;
+            const bubble = document.createElement('div');
+            bubble.className = isMine ? "my-bubble" : "friend-bubble";
+            bubble.style.cssText = `
+                background-color: ${isMine ? '#0044A6' : '#0175C8'};
+                color: white;
+                padding: 10px 14px;
+                border-radius: ${isMine ? '15px 15px 0 15px' : '15px 15px 15px 0'};
+                max-width: 75%;
+                position: relative;
+                box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            `;
+            bubble.innerHTML = `
+                <div style="font-size: 15px; line-height: 1.4;">${text}</div>
+                <div style="font-size: 10px; text-align: right; margin-top: 5px; opacity: 0.8;">
+                    ${getTime()} <span class="tick">${isMine ? '✔✔' : ''}</span>
+                </div>
+            `;
+            container.appendChild(bubble);
+            return container;
+        };
+        const handleResponse = () => {
+            statusHeader.innerText = "sedang mengetik...";
+            statusHeader.style.color = "#29ABCB";
+            setTimeout(() => {
+                document.querySelectorAll('.tick').forEach(t => t.style.color = "#4FC3F7");
+                statusHeader.innerText = "online";
+                statusHeader.style.color = "aliceblue";
+                const quotes = ["okeeh", "Lagi belajar coding nih 💻", "Siap bosqu!", "Mantap jiwa", "Coba tanya lagi nanti ya.", "Wkwk, oke!","trus trus"];
+                const pick = quotes[Math.floor(Math.random() * quotes.length)];
+                chatArea.appendChild(createBubble(pick, false));
+                receiveSound.play().catch(() => {});
+                chatArea.scrollTop = chatArea.scrollHeight;
+            }, 2500);
+        };
+        const sendMessage = () => {
+            const val = messageInput.value.trim();
+            if (val !== "") {
+                chatArea.appendChild(createBubble(val, true));
+                sendSound.play().catch(() => {});
+                messageInput.value = "";
+                chatArea.scrollTop = chatArea.scrollHeight;
+                setTimeout(handleResponse, 1000);
+            }
+        };
+        chatItems.forEach(item => {
+            item.addEventListener('click', () => {
+                const name = item.querySelector('h3').innerText;
+                const pic = item.querySelector('.chat-img img').src;
+                contactNameHeader.innerText = name;
+                if (mainImgHeader) mainImgHeader.src = pic;
+                chatArea.innerHTML = `<div style="text-align:center; color:white; background:rgba(0,0,0,0.3); padding:2px 10px; border-radius:5px; font-size:11px; margin: 10px auto; width: fit-content;">HARI INI</div>`;
+                statusHeader.innerText = "online";
+                chatItems.forEach(i => i.style.background = "transparent");
+                item.style.background = "rgba(41, 171, 203, 0.2)";
+            });
+        });
+        searchInput.addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            chatItems.forEach(item => {
+                const name = item.querySelector('h3').innerText.toLowerCase();
+                item.style.display = name.includes(term) ? "flex" : "none";
+            });
+        });
+        sendBtn.addEventListener('click', sendMessage);
+        messageInput.addEventListener('keypress', (e) => { if (e.key === 'Enter') sendMessage(); });
+    });
+    const addImageFeature = () => {
+        const fileInput = document.createElement('input');
+        fileInput.type = 'file';
+        fileInput.accept = 'image/*';
+        const attachBtn = document.querySelector('.pesan-kiri');
+        attachBtn.addEventListener('click', () => fileInput.click());
+        fileInput.addEventListener('change', () => {
+            const file = fileInput.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const imgTag = `<img src="${e.target.result}" class="sent-image" style="max-width:100%; border-radius:10px;">`;
+                    // Note: ensure createBubble can handle HTML or use a modified version
+                    const container = document.createElement('div');
+                    container.style.cssText = `display:flex; width:100%; justify-content:flex-end; margin-bottom:12px;`;
+                    const bubble = document.createElement('div');
+                    bubble.style.cssText = `background-color:#0044A6; padding:10px; border-radius:15px 15px 0 15px; max-width:75%;`;
+                    bubble.innerHTML = imgTag;
+                    container.appendChild(bubble);
+                    document.querySelector('.isi-chat-utama').appendChild(container);
+                    document.querySelector('.isi-chat-utama').scrollTop = document.querySelector('.isi-chat-utama').scrollHeight;
+                };
+                reader.readAsDataURL(file);
+            }
+        });
+    };
+    const addVoiceNoteFeature = () => {
+        const micBtn = document.querySelector('.pesan-kanan-mic');
+        let isRecording = false;
+        if(micBtn) {
+            micBtn.addEventListener('click', () => {
+                isRecording = !isRecording;
+                if (isRecording) {
+                    micBtn.classList.add('recording-active');
+                    document.querySelector('.input-bawah input').placeholder = "Recording...";
+                } else {
+                    micBtn.classList.remove('recording-active');
+                    document.querySelector('.input-bawah input').placeholder = "Ketik pesan";
+                    const vnBubble = `<div style="display:flex; align-items:center; gap:10px;">
+                        <i class="fa-solid fa-play"></i>
+                        <div style="width:100px; height:3px; background:white; border-radius:2px;"></div>
+                        <span>0:05</span>
+                    </div>`;
+                    // Use manual creation if createBubble doesn't support HTML
+                }
+            });
+        }
+    };
+    addImageFeature();
+    addVoiceNoteFeature();
+    const autoScrollChat = () => {
+        const chatArea = document.querySelector('.isi-chat-utama');
+        chatArea.scrollTo({ top: chatArea.scrollHeight, behavior: 'smooth' });
+    };
+    window.addEventListener('resize', () => {
+        let vh = window.innerHeight * 0.01;
+        document.documentElement.style.setProperty('--vh', `${vh}px`);
+    });
 
+    chatItems.forEach(item => {
+    item.addEventListener('click', () => {
+        // --- LANGKAH 1: SIMPAN CHAT LAMA ---
+        // Sebelum ganti orang, simpan dulu apa yang ada di layar ke buku catatan.
+        if (currentContact !== "") {
+            chatHistory[currentContact] = chatArea.innerHTML;
+        }
+
+        // --- LANGKAH 2: GANTI IDENTITAS ---
+        // Sekarang baru kita ganti identitas orangnya
+        const name = item.querySelector('h3').innerText;
+        currentContact = name;
+
+        // --- LANGKAH 3: AMBIL CHAT BARU ---
+        // Cek di buku, ada gak chat buat orang baru ini?
+        if (chatHistory[name]) {
+            chatArea.innerHTML = chatHistory[name];
+        } else {
+            // Kalau nggak ada, kosongin layar atau kasih teks pembuka
+            chatArea.innerHTML = `<p style="text-align:center; color:gray; margin-top:20px;">Mulai chat dengan ${name}</p>`;
+        }
+
+        // Geser scroll ke paling bawah
+        chatArea.scrollTop = chatArea.scrollHeight;
+    });
+});
+    </script>
+</body>
 </html>
